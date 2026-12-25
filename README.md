@@ -31,4 +31,4 @@ Códigos para teste e exemplos de Arduino e ESP32: sketches curtos e diretos par
 
 ## Autor
 
-Davi Vieira da Silva (Cranfin) — Equipe EngreBot
+Davi Vieira da Silva (Cranfin)
